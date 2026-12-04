@@ -2398,5 +2398,55 @@
 "BOTZ": "gucl",
 "SMH": "gucl"
 }
+},
+"2026-12-04": {
+"skor": 57,
+"etiket": "Nötr / Karışık",
+"sinyal": {
+"us10y": -1,
+"dxy": 0,
+"vix": 0,
+"spx_vs_200": 0,
+"breadth": 1,
+"rsp_rel_3m": 1,
+"brent": 0
+},
+"deger": {
+"spx": 7405.98,
+"ndx": 24773.0195,
+"dji": 51156.8711,
+"rut": 2778.6965,
+"vix": 18.46,
+"move": 92.7247,
+"wti": 83.72,
+"brent": 89.53,
+"gold": 3718.3,
+"btc": 52245.0391,
+"us10y": 5.076,
+"dxy": 105.066
+},
+"saglik": 69,
+"rotasyon": {
+"XBI": "lider",
+"XLP": "zayif",
+"XLV": "zayif",
+"XLY": "zayif",
+"XLU": "zayif",
+"XLC": "lider",
+"ITB": "zayif",
+"RSP": "zayif",
+"XLF": "zayif",
+"XLRE": "zayif",
+"XLB": "lider",
+"XLI": "lider",
+"IGV": "lider",
+"XLE": "gucl",
+"IWM": "lider",
+"GRID": "lider",
+"KRE": "geride",
+"XLK": "gucl",
+"BOTZ": "gucl",
+"SMH": "gucl"
+}
 }
 }
