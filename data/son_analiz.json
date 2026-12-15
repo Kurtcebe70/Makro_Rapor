@@ -1,6 +1,6 @@
 {
  "analiz": {
-  "tarih": "2026-12-14",
+  "tarih": "2026-12-16",
   "metrics": {
    "spx": {
     "anahtar": "spx",
@@ -13,19 +13,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^GSPC",
     "ok": true,
-    "deger": 7023.6401,
-    "onceki": 7066.1699,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -0.6,
+    "deger": 6893.46,
+    "onceki": 6984.5801,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -1.3,
     "degisim_birim": "%",
     "yil_min": 6343.7202,
     "yil_max": 7818.9302,
-    "yil_konum": 46,
-    "z": -0.6,
+    "yil_konum": 37,
+    "z": -1.3,
     "bayat": false,
     "spark": [
-     7757.6401,
      7753.1099,
      7728.2002,
      7748.5,
@@ -114,7 +113,8 @@
      7258.0698,
      7046.5698,
      7066.1699,
-     7023.6401
+     6984.5801,
+     6893.46
     ]
    },
    "ndx": {
@@ -128,19 +128,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^IXIC",
     "ok": true,
-    "deger": 23468.5117,
-    "onceki": 23587.9609,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -0.51,
+    "deger": 23106.4277,
+    "onceki": 23308.75,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -0.87,
     "degisim_birim": "%",
     "yil_min": 20794.6406,
     "yil_max": 27599.7891,
-    "yil_konum": 39,
-    "z": -0.4,
+    "yil_konum": 34,
+    "z": -0.6,
     "bayat": false,
     "spark": [
-     26690.6191,
      26605.3594,
      26445.4492,
      26588.4902,
@@ -229,7 +228,8 @@
      24063.3809,
      23334.3398,
      23587.9609,
-     23468.5117
+     23308.75,
+     23106.4277
     ]
    },
    "dji": {
@@ -243,19 +243,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^DJI",
     "ok": true,
-    "deger": 48687.9688,
-    "onceki": 48993.8789,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -0.62,
+    "deger": 47713.5117,
+    "onceki": 48499.5508,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -1.62,
     "degisim_birim": "%",
     "yil_min": 45166.6406,
     "yil_max": 54349.1211,
-    "yil_konum": 38,
-    "z": -0.7,
+    "yil_konum": 28,
+    "z": -1.8,
     "bayat": false,
     "spark": [
-     54036.9297,
      53975.9805,
      53791.8516,
      53770.2695,
@@ -344,7 +343,8 @@
      50735.1719,
      49148.5898,
      48993.8789,
-     48687.9688
+     48499.5508,
+     47713.5117
     ]
    },
    "rut": {
@@ -357,19 +357,18 @@
     "panel": "Piyasa",
     "kaynak_kullanilan": "yahoo:^RUT",
     "ok": true,
-    "deger": 2626.761,
-    "onceki": 2646.1599,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -0.73,
+    "deger": 2585.5518,
+    "onceki": 2620.5801,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -1.34,
     "degisim_birim": "%",
     "yil_min": 2414.01,
     "yil_max": 3068.4199,
-    "yil_konum": 33,
-    "z": -0.6,
+    "yil_konum": 26,
+    "z": -1.1,
     "bayat": false,
     "spark": [
-     3034.49,
      3017.3999,
      3027.1201,
      3045.48,
@@ -458,7 +457,8 @@
      2734.8601,
      2653.03,
      2646.1599,
-     2626.761
+     2620.5801,
+     2585.5518
     ]
    },
    "vix": {
@@ -472,19 +472,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^VIX",
     "ok": true,
-    "deger": 24.48,
-    "onceki": 23.25,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": 1.23,
+    "deger": 25.4,
+    "onceki": 24.61,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": 0.79,
     "degisim_birim": "Δ",
     "yil_min": 13.47,
     "yil_max": 35.89,
-    "yil_konum": 49,
-    "z": 0.6,
+    "yil_konum": 53,
+    "z": 0.4,
     "bayat": false,
     "spark": [
-     15.28,
      14.55,
      14.63,
      14.25,
@@ -573,7 +572,8 @@
      20.73,
      26.23,
      23.25,
-     24.48
+     24.61,
+     25.4
     ]
    },
    "move": {
@@ -586,19 +586,18 @@
     "panel": "Risk",
     "kaynak_kullanilan": "yahoo:^MOVE",
     "ok": true,
-    "deger": 91.7093,
-    "onceki": 87.59,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": 4.119,
+    "deger": 92.6031,
+    "onceki": 92.36,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": 0.243,
     "degisim_birim": "Δ",
     "yil_min": 55.77,
     "yil_max": 115.02,
-    "yil_konum": 61,
-    "z": 0.9,
+    "yil_konum": 62,
+    "z": 0.1,
     "bayat": false,
     "spark": [
-     73.58,
      76.12,
      72.03,
      75.46,
@@ -687,7 +686,8 @@
      88.74,
      86.09,
      87.59,
-     91.7093
+     92.36,
+     92.6031
     ]
    },
    "wti": {
@@ -701,19 +701,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:CL=F",
     "ok": true,
-    "deger": 78.07,
-    "onceki": 77.2,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": 1.13,
+    "deger": 76.05,
+    "onceki": 77.52,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -1.9,
     "degisim_birim": "%",
     "yil_min": 55.27,
     "yil_max": 112.95,
-    "yil_konum": 40,
-    "z": 0.3,
+    "yil_konum": 36,
+    "z": -0.5,
     "bayat": false,
     "spark": [
-     78.18,
      82.13,
      83.2,
      83.27,
@@ -802,7 +801,8 @@
      82.01,
      81.91,
      77.2,
-     78.07
+     77.52,
+     76.05
     ]
    },
    "brent": {
@@ -816,19 +816,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:BZ=F",
     "ok": true,
-    "deger": 85.25,
-    "onceki": 84.77,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": 0.57,
+    "deger": 81.83,
+    "onceki": 84.78,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -3.48,
     "degisim_birim": "%",
     "yil_min": 58.92,
     "yil_max": 118.35,
-    "yil_konum": 44,
-    "z": 0.2,
+    "yil_konum": 39,
+    "z": -1.0,
     "bayat": false,
     "spark": [
-     83.55,
      87.72,
      88.91,
      88.98,
@@ -917,7 +916,8 @@
      89.7,
      90.18,
      84.77,
-     85.25
+     84.78,
+     81.83
     ]
    },
    "gold": {
@@ -931,19 +931,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:GC=F",
     "ok": true,
-    "deger": 3686.6001,
-    "onceki": 3743.7,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -1.53,
+    "deger": 3726.3999,
+    "onceki": 3689.6001,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": 1.0,
     "degisim_birim": "%",
     "yil_min": 3515.3999,
     "yil_max": 5318.3999,
-    "yil_konum": 9,
-    "z": -0.8,
+    "yil_konum": 12,
+    "z": 0.5,
     "bayat": false,
     "spark": [
-     4399.7002,
      4419.7002,
      4441.1001,
      4467.5,
@@ -1032,7 +1031,8 @@
      3801.8,
      3745.8,
      3743.7,
-     3686.6001
+     3689.6001,
+     3726.3999
     ]
    },
    "btc": {
@@ -1046,19 +1046,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:BTC-USD",
     "ok": true,
-    "deger": 46678.4883,
-    "onceki": 47585.7734,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-13",
-    "degisim": -1.91,
+    "deger": 45162.0117,
+    "onceki": 45696.6406,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -1.17,
     "degisim_birim": "%",
     "yil_min": 43018.3359,
     "yil_max": 96929.3281,
-    "yil_konum": 7,
-    "z": -0.7,
+    "yil_konum": 4,
+    "z": -0.5,
     "bayat": false,
     "spark": [
-     76150.3203,
      76403.7734,
      80901.4609,
      81233.6797,
@@ -1147,7 +1146,8 @@
      46930.4453,
      47602.0625,
      47585.7734,
-     46678.4883
+     45696.6406,
+     45162.0117
     ]
    },
    "fedfunds": {
@@ -1184,19 +1184,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^TNX",
     "ok": true,
-    "deger": 4.851,
-    "onceki": 4.883,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": -3.2,
+    "deger": 4.839,
+    "onceki": 4.859,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -2.0,
     "degisim_birim": "bp",
     "yil_min": 3.962,
     "yil_max": 5.311,
-    "yil_konum": 66,
-    "z": -0.7,
+    "yil_konum": 65,
+    "z": -0.4,
     "bayat": false,
     "spark": [
-     4.66,
      4.699,
      4.684,
      4.682,
@@ -1285,7 +1284,8 @@
      4.937,
      4.929,
      4.883,
-     4.851
+     4.859,
+     4.839
     ]
    },
    "real10": {
@@ -1333,19 +1333,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:DX-Y.NYB",
     "ok": true,
-    "deger": 105.885,
-    "onceki": 105.51,
-    "tarih": "2026-12-14",
-    "onceki_tarih": "2026-12-11",
-    "degisim": 0.36,
+    "deger": 105.809,
+    "onceki": 105.92,
+    "tarih": "2026-12-15",
+    "onceki_tarih": "2026-12-14",
+    "degisim": -0.1,
     "degisim_birim": "%",
     "yil_min": 96.22,
-    "yil_max": 105.885,
-    "yil_konum": 100,
-    "z": 1.1,
+    "yil_max": 105.92,
+    "yil_konum": 99,
+    "z": -0.3,
     "bayat": false,
     "spark": [
-     99.6,
      99.81,
      99.82,
      100.01,
@@ -1434,7 +1433,8 @@
      104.65,
      105.67,
      105.51,
-     105.885
+     105.92,
+     105.809
     ]
    },
    "walcl": {
@@ -1668,97 +1668,97 @@
   "derived": {
    "spx_vs_200": {
     "ad": "S&P 500 / 200G ortalama",
-    "deger": -4.76,
+    "deger": -6.52,
     "birim": "%"
    },
    "breadth": {
     "ad": "Sektörlerin 200G üstünde olanı",
-    "deger": 36,
+    "deger": 18,
     "birim": "%",
-    "detay": "4/11",
+    "detay": "2/11",
     "sektorler": [
      {
       "sembol": "XLC",
       "ustunde": false,
-      "uzaklik": -1.86,
-      "ay": 1.71,
+      "uzaklik": -3.06,
+      "ay": -0.63,
       "ust50": true
      },
      {
       "sembol": "XLRE",
-      "ustunde": true,
-      "uzaklik": 0.37,
-      "ay": -1.39,
+      "ustunde": false,
+      "uzaklik": -0.16,
+      "ay": -1.94,
       "ust50": true
      },
      {
       "sembol": "XLP",
       "ustunde": true,
-      "uzaklik": 4.64,
-      "ay": -2.05,
-      "ust50": true
+      "uzaklik": 3.14,
+      "ay": -4.82,
+      "ust50": false
      },
      {
       "sembol": "XLU",
       "ustunde": false,
-      "uzaklik": -4.33,
-      "ay": -3.55,
+      "uzaklik": -5.09,
+      "ay": -4.88,
+      "ust50": false
+     },
+     {
+      "sembol": "XLY",
+      "ustunde": false,
+      "uzaklik": -1.53,
+      "ay": -5.27,
       "ust50": false
      },
      {
       "sembol": "XLI",
       "ustunde": false,
-      "uzaklik": -5.65,
-      "ay": -3.85,
-      "ust50": false
-     },
-     {
-      "sembol": "XLY",
-      "ustunde": true,
-      "uzaklik": 0.12,
-      "ay": -4.05,
+      "uzaklik": -7.75,
+      "ay": -5.68,
       "ust50": false
      },
      {
       "sembol": "XLV",
       "ustunde": true,
-      "uzaklik": 9.75,
-      "ay": -4.89,
+      "uzaklik": 8.0,
+      "ay": -6.86,
       "ust50": false
      },
      {
       "sembol": "XLB",
       "ustunde": false,
-      "uzaklik": -3.37,
-      "ay": -5.66,
+      "uzaklik": -6.02,
+      "ay": -8.1,
       "ust50": false
      },
      {
       "sembol": "XLF",
       "ustunde": false,
-      "uzaklik": -0.88,
-      "ay": -7.54,
-      "ust50": false
-     },
-     {
-      "sembol": "XLE",
-      "ustunde": false,
-      "uzaklik": -2.84,
-      "ay": -8.98,
+      "uzaklik": -2.75,
+      "ay": -10.0,
       "ust50": false
      },
      {
       "sembol": "XLK",
       "ustunde": false,
-      "uzaklik": -10.33,
-      "ay": -10.86,
+      "uzaklik": -12.03,
+      "ay": -10.74,
+      "ust50": false
+     },
+     {
+      "sembol": "XLE",
+      "ustunde": false,
+      "uzaklik": -5.48,
+      "ay": -12.32,
       "ust50": false
      }
     ]
    },
    "rsp_rel_3m": {
     "ad": "Eşit ağırlık / S&P (3 ay)",
-    "deger": 6.63,
+    "deger": 7.01,
     "birim": "%"
    }
   },
@@ -1770,12 +1770,12 @@
      "yesil_alti": 4.5,
      "kirmizi_ustu": 5.0,
      "ad": "10Y Hazine",
-     "deger": 4.851,
+     "deger": 4.839,
      "puan": 0,
      "yesil": 4.5,
      "kirmizi": 5.0,
      "dusuk_iyi": true,
-     "asim": -0.3
+     "asim": -0.32
     },
     {
      "metrik": "dxy",
@@ -1783,12 +1783,12 @@
      "yesil_alti": 100,
      "kirmizi_ustu": 106,
      "ad": "Dolar Endeksi (DXY)",
-     "deger": 105.885,
+     "deger": 105.809,
      "puan": 0,
      "yesil": 100,
      "kirmizi": 106,
      "dusuk_iyi": true,
-     "asim": -0.02
+     "asim": -0.03
     },
     {
      "metrik": "vix",
@@ -1796,12 +1796,12 @@
      "yesil_alti": 16,
      "kirmizi_ustu": 25,
      "ad": "VIX (korku)",
-     "deger": 24.48,
-     "puan": 0,
+     "deger": 25.4,
+     "puan": -1,
      "yesil": 16,
      "kirmizi": 25,
      "dusuk_iyi": true,
-     "asim": -0.06
+     "asim": 0.04
     },
     {
      "metrik": "spx_vs_200",
@@ -1809,12 +1809,12 @@
      "yesil_ustu": 3,
      "kirmizi_alti": 0,
      "ad": "S&P 500 / 200G ortalama",
-     "deger": -4.76,
+     "deger": -6.52,
      "puan": -1,
      "yesil": 3,
      "kirmizi": 0,
      "dusuk_iyi": false,
-     "asim": 1.59
+     "asim": 2.17
     },
     {
      "metrik": "breadth",
@@ -1822,12 +1822,12 @@
      "yesil_ustu": 65,
      "kirmizi_alti": 40,
      "ad": "Sektörlerin 200G üstünde olanı",
-     "deger": 36,
+     "deger": 18,
      "puan": -1,
      "yesil": 65,
      "kirmizi": 40,
      "dusuk_iyi": false,
-     "asim": 0.16
+     "asim": 0.88
     },
     {
      "metrik": "rsp_rel_3m",
@@ -1835,12 +1835,12 @@
      "yesil_ustu": 0,
      "kirmizi_alti": -4,
      "ad": "Eşit ağırlık / S&P (3 ay)",
-     "deger": 6.63,
+     "deger": 7.01,
      "puan": 1,
      "yesil": 0,
      "kirmizi": -4,
      "dusuk_iyi": false,
-     "asim": -2.66
+     "asim": -2.75
     },
     {
      "metrik": "brent",
@@ -1848,12 +1848,12 @@
      "yesil_alti": 80,
      "kirmizi_ustu": 100,
      "ad": "Brent",
-     "deger": 85.25,
+     "deger": 81.83,
      "puan": 0,
      "yesil": 80,
      "kirmizi": 100,
      "dusuk_iyi": true,
-     "asim": -0.74
+     "asim": -0.91
     }
    ],
    "ayaklar": [
@@ -1865,9 +1865,9 @@
     },
     {
      "ad": "Risk İştahı",
-     "skor": 38,
+     "skor": 25,
      "n": 4,
-     "etiket": "Karışık"
+     "etiket": "Baskılı"
     },
     {
      "ad": "Enflasyon Riski",
@@ -1876,30 +1876,37 @@
      "etiket": "Karışık"
     }
    ],
-   "skor": 43,
-   "rejim": "notr",
-   "etiket": "Nötr / Karışık"
+   "skor": 36,
+   "rejim": "risk_off",
+   "etiket": "Risk Kapalı"
   },
   "alerts": [
    {
     "tur": "risk",
     "seviye": "YÜKSEK",
     "baslik": "S&P 500 / 200G ortalama kırmızı bölgede",
-    "metin": "S&P 500 / 200G ortalama −4,76 ile kırmızı eşik 0'in altında. (Risk İştahı)",
+    "metin": "S&P 500 / 200G ortalama −6,52 ile kırmızı eşik 0'in altında. (Risk İştahı)",
+    "siralama": 2
+   },
+   {
+    "tur": "risk",
+    "seviye": "YÜKSEK",
+    "baslik": "Sektörlerin 200G üstünde olanı kırmızı bölgede",
+    "metin": "Sektörlerin 200G üstünde olanı 18 ile kırmızı eşik 40'in altında. (Risk İştahı)",
     "siralama": 2
    },
    {
     "tur": "risk",
     "seviye": "ORTA",
-    "baslik": "Sektörlerin 200G üstünde olanı kırmızı bölgede",
-    "metin": "Sektörlerin 200G üstünde olanı 36 ile kırmızı eşik 40'in altında. (Risk İştahı)",
+    "baslik": "VIX (korku) kırmızı bölgede",
+    "metin": "VIX (korku) 25,40 ile kırmızı eşik 25'in üstünde. (Risk İştahı)",
     "siralama": 1
    },
    {
     "tur": "destek",
     "seviye": "DESTEK",
     "baslik": "Eşit ağırlık / S&P (3 ay) destekleyici",
-    "metin": "Eşit ağırlık / S&P (3 ay) 6,63 ile yeşil eşiğin (0) iyi tarafında.",
+    "metin": "Eşit ağırlık / S&P (3 ay) 7,01 ile yeşil eşiğin (0) iyi tarafında.",
     "siralama": -1
    }
   ],
@@ -1913,18 +1920,18 @@
       "op": "<",
       "esik": 5.05,
       "ad": "10Y Hazine",
-      "mevcut": 4.851,
+      "mevcut": 4.839,
       "saglandi": true,
-      "mesafe": -0.199
+      "mesafe": -0.211
      },
      {
       "metrik": "dxy",
       "op": "<",
       "esik": 99,
       "ad": "Dolar Endeksi (DXY)",
-      "mevcut": 105.885,
+      "mevcut": 105.809,
       "saglandi": false,
-      "mesafe": 6.885
+      "mesafe": 6.809
      }
     ],
     "metin": "Tahvil faizi düşer, hisse değerlemeleri üzerindeki yük azalır. Teknoloji ve büyüme hisseleri genelde ilk tepki verir. AI ve uzay temaları (NVDA, VRT, SPCX, RKLB) faize en duyarlı grup.\n",
@@ -1942,9 +1949,9 @@
        5.3
       ],
       "ad": "10Y Hazine",
-      "mevcut": 4.851,
+      "mevcut": 4.839,
       "saglandi": false,
-      "mesafe": 0.199
+      "mesafe": 0.211
      }
     ],
     "metin": "Endeksler dar bantta gezinir, hisse seçimi öne çıkar. Kredi farkları dar kaldıkça sert satış beklenmez; planlı DCA takvimine sadık kalmak için tipik ortam.\n",
@@ -1959,18 +1966,18 @@
       "op": ">",
       "esik": 5.3,
       "ad": "10Y Hazine",
-      "mevcut": 4.851,
+      "mevcut": 4.839,
       "saglandi": false,
-      "mesafe": 0.449
+      "mesafe": 0.461
      },
      {
       "metrik": "brent",
       "op": ">",
       "esik": 110,
       "ad": "Brent",
-      "mevcut": 85.25,
+      "mevcut": 81.83,
       "saglandi": false,
-      "mesafe": 24.75
+      "mesafe": 28.17
      },
      {
       "metrik": "hy",
@@ -1992,22 +1999,21 @@
      "sembol": "SPCX",
      "tema": "Uzay (SpaceX)",
      "ok": true,
-     "fiyat": 146.89,
-     "tarih": "2026-12-14",
-     "gun": 1.47,
-     "ay": 4.97,
-     "zirveden": -30.51,
+     "fiyat": 149.25,
+     "tarih": "2026-12-15",
+     "gun": 1.57,
+     "ay": 7.29,
+     "zirveden": -29.4,
      "sma200_uzaklik": null,
-     "rsi": 58.0,
-     "rel_3m": 9.8,
+     "rsi": 59.8,
+     "rel_3m": 7.6,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %31)"
+       "Geri çekilme bölgesi (zirveden %29)"
       ]
      ],
      "spark": [
-      133.11,
       138.74,
       133.29,
       146.15,
@@ -2096,25 +2102,26 @@
       137.98,
       139.22,
       144.76,
-      146.89
+      146.95,
+      149.25
      ]
     },
     {
      "sembol": "VRT",
      "tema": "Veri merkezi güç/soğutma",
      "ok": true,
-     "fiyat": 173.17,
-     "tarih": "2026-12-14",
-     "gun": 0.51,
-     "ay": -17.4,
-     "zirveden": -53.97,
-     "sma200_uzaklik": -35.27,
-     "rsi": 42.3,
-     "rel_3m": -18.8,
+     "fiyat": 168.22,
+     "tarih": "2026-12-15",
+     "gun": -1.38,
+     "ay": -16.75,
+     "zirveden": -55.29,
+     "sma200_uzaklik": -37.01,
+     "rsi": 40.4,
+     "rel_3m": -21.1,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %54)"
+       "Geri çekilme bölgesi (zirveden %55)"
       ],
       [
        "down",
@@ -2122,7 +2129,6 @@
       ]
      ],
      "spark": [
-      272.4,
       270.1,
       281.81,
       288.36,
@@ -2211,33 +2217,37 @@
       185.03,
       170.46,
       172.29,
-      173.17
+      170.58,
+      168.22
      ]
     },
     {
      "sembol": "NVDA",
      "tema": "AI hesaplama",
      "ok": true,
-     "fiyat": 125.18,
-     "tarih": "2026-12-14",
-     "gun": -1.84,
-     "ay": -24.68,
-     "zirveden": -47.68,
-     "sma200_uzaklik": -37.4,
-     "rsi": 31.7,
-     "rel_3m": -33.6,
+     "fiyat": 119.22,
+     "tarih": "2026-12-15",
+     "gun": -3.56,
+     "ay": -26.79,
+     "zirveden": -50.17,
+     "sma200_uzaklik": -40.29,
+     "rsi": 29.4,
+     "rel_3m": -35.6,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %48)"
+       "Geri çekilme bölgesi (zirveden %50)"
       ],
       [
        "down",
        "200G altında"
+      ],
+      [
+       "zone",
+       "RSI 29 · aşırı satım"
       ]
      ],
      "spark": [
-      223.96,
       217.55,
       217.5,
       224.09,
@@ -2326,25 +2336,26 @@
       132.82,
       125.57,
       127.53,
-      125.18
+      123.62,
+      119.22
      ]
     },
     {
      "sembol": "QCOM",
      "tema": "Mobil / uç cihaz AI çipleri",
      "ok": true,
-     "fiyat": 149.51,
-     "tarih": "2026-12-14",
-     "gun": -3.94,
-     "ay": -15.6,
-     "zirveden": -40.44,
-     "sma200_uzaklik": -13.16,
-     "rsi": 39.3,
-     "rel_3m": -13.0,
+     "fiyat": 145.98,
+     "tarih": "2026-12-15",
+     "gun": -1.6,
+     "ay": -15.36,
+     "zirveden": -41.85,
+     "sma200_uzaklik": -15.22,
+     "rsi": 37.5,
+     "rel_3m": -12.3,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %40)"
+       "Geri çekilme bölgesi (zirveden %42)"
       ],
       [
        "down",
@@ -2352,7 +2363,6 @@
       ]
      ],
      "spark": [
-      167.86,
       162.17,
       162.68,
       163.07,
@@ -2441,25 +2451,26 @@
       160.97,
       151.96,
       155.65,
-      149.51
+      148.35,
+      145.98
      ]
     },
     {
      "sembol": "ANTW",
      "tema": "Anthropic AI ekosistemi (ETF)",
      "ok": true,
-     "fiyat": 20.52,
-     "tarih": "2026-12-14",
-     "gun": -0.56,
-     "ay": -5.89,
-     "zirveden": -21.39,
+     "fiyat": 20.76,
+     "tarih": "2026-12-15",
+     "gun": 1.91,
+     "ay": -2.4,
+     "zirveden": -20.49,
      "sma200_uzaklik": null,
-     "rsi": 47.9,
-     "rel_3m": -5.5,
+     "rsi": 49.6,
+     "rel_3m": -4.4,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %21)"
+       "Geri çekilme bölgesi (zirveden %20)"
       ]
      ],
      "spark": [
@@ -2548,21 +2559,22 @@
       21.22,
       20.51,
       20.64,
-      20.52
+      20.37,
+      20.76
      ]
     },
     {
      "sembol": "RKLB",
      "tema": "Uzay fırlatma ve uydu",
      "ok": true,
-     "fiyat": 56.47,
-     "tarih": "2026-12-14",
-     "gun": 1.12,
-     "ay": -11.87,
-     "zirveden": -62.41,
-     "sma200_uzaklik": -26.17,
-     "rsi": 50.9,
-     "rel_3m": -3.8,
+     "fiyat": 57.02,
+     "tarih": "2026-12-15",
+     "gun": 0.18,
+     "ay": -7.33,
+     "zirveden": -62.04,
+     "sma200_uzaklik": -25.38,
+     "rsi": 51.7,
+     "rel_3m": -1.8,
      "isaretler": [
       [
        "zone",
@@ -2574,7 +2586,6 @@
       ]
      ],
      "spark": [
-      82.83,
       80.04,
       80.01,
       81.17,
@@ -2663,25 +2674,26 @@
       58.06,
       56.67,
       55.84,
-      56.47
+      56.92,
+      57.02
      ]
     },
     {
      "sembol": "ISRG",
      "tema": "Robotik cerrahi",
      "ok": true,
-     "fiyat": 413.37,
-     "tarih": "2026-12-14",
-     "gun": 2.66,
-     "ay": -6.03,
-     "zirveden": -30.27,
-     "sma200_uzaklik": -2.02,
-     "rsi": 46.1,
-     "rel_3m": 17.0,
+     "fiyat": 401.79,
+     "tarih": "2026-12-15",
+     "gun": -2.09,
+     "ay": -9.42,
+     "zirveden": -32.23,
+     "sma200_uzaklik": -4.66,
+     "rsi": 41.2,
+     "rel_3m": 13.8,
      "isaretler": [
       [
        "zone",
-       "Geri çekilme bölgesi (zirveden %30)"
+       "Geri çekilme bölgesi (zirveden %32)"
       ],
       [
        "down",
@@ -2689,7 +2701,6 @@
       ]
      ],
      "spark": [
-      378.81,
       393.38,
       401.23,
       401.27,
@@ -2778,71 +2789,72 @@
       412.63,
       395.64,
       402.67,
-      413.37
+      410.35,
+      401.79
      ]
     }
    ],
-   "dca_notu": "Rejim karışık: planlı DCA sürer, ek alımlar yalnızca geri çekilme bölgesindeki adaylarda.",
+   "dca_notu": "Rejim baskılı: planlı DCA sürer; ek alım için kredi farkı ve VIX'in sakinleşmesini bekle.",
    "bolge": 20,
    "benchmark": "SPY"
   },
   "degisenler": [
-   "Rejim skoru 50 → 43 (Nötr / Karışık).",
-   "breadth sinyali sarı → kırmızı oldu.",
-   "VIX (korku): 23,04 → 24,48.",
-   "10Y Hazine: %4,88 → %4,85.",
-   "Dolar Endeksi (DXY): 105,55 → 105,89.",
-   "Brent: 83,34 $ → 85,25 $.",
-   "S&P 500: 7.107,1 → 7.023,6."
+   "Rejim skoru 43 → 36 (Risk Kapalı).",
+   "VIX (korku) sinyali sarı → kırmızı oldu.",
+   "VIX (korku): 24,48 → 25,40.",
+   "10Y Hazine: %4,85 → %4,84.",
+   "Dolar Endeksi (DXY): 105,89 → 105,81.",
+   "Brent: 85,25 $ → 81,83 $.",
+   "S&P 500: 7.023,6 → 6.893,5."
   ],
   "kayit": {
-   "skor": 43,
-   "etiket": "Nötr / Karışık",
+   "skor": 36,
+   "etiket": "Risk Kapalı",
    "sinyal": {
     "us10y": 0,
     "dxy": 0,
-    "vix": 0,
+    "vix": -1,
     "spx_vs_200": -1,
     "breadth": -1,
     "rsp_rel_3m": 1,
     "brent": 0
    },
    "deger": {
-    "spx": 7023.6401,
-    "ndx": 23468.5117,
-    "dji": 48687.9688,
-    "rut": 2626.761,
-    "vix": 24.48,
-    "move": 91.7093,
-    "wti": 78.07,
-    "brent": 85.25,
-    "gold": 3686.6001,
-    "btc": 46678.4883,
-    "us10y": 4.851,
-    "dxy": 105.885
+    "spx": 6893.46,
+    "ndx": 23106.4277,
+    "dji": 47713.5117,
+    "rut": 2585.5518,
+    "vix": 25.4,
+    "move": 92.6031,
+    "wti": 76.05,
+    "brent": 81.83,
+    "gold": 3726.3999,
+    "btc": 45162.0117,
+    "us10y": 4.839,
+    "dxy": 105.809
    },
-   "saglik": 45,
+   "saglik": 31,
    "rotasyon": {
     "XBI": "lider",
-    "XLV": "zayif",
-    "XLP": "zayif",
+    "XLV": "lider",
+    "XLP": "lider",
     "XLRE": "lider",
     "XLC": "lider",
     "XLY": "zayif",
     "XLU": "zayif",
-    "RSP": "zayif",
-    "ITB": "zayif",
     "IGV": "lider",
-    "XLI": "lider",
-    "XLB": "zayif",
+    "RSP": "zayif",
+    "XLI": "zayif",
     "XLF": "zayif",
+    "XLB": "zayif",
+    "ITB": "zayif",
     "XLE": "geride",
     "IWM": "zayif",
     "GRID": "gucl",
     "BOTZ": "gucl",
     "XLK": "gucl",
     "KRE": "geride",
-    "SMH": "gucl"
+    "SMH": "geride"
    }
   },
   "manuel": {
@@ -2884,8 +2896,8 @@
   },
   "teknik": {
    "saglik": {
-    "skor": 45,
-    "etiket": "Kararsız",
+    "skor": 31,
+    "etiket": "Temkinli",
     "ayaklar": {
      "Trend": {
       "puan": 2.5,
@@ -2898,8 +2910,8 @@
       "agirlik": 15
      },
      "Genişlik": {
-      "puan": 3.6,
-      "not": "Sektörlerin %36'ı 200G, %27'ı 50G üstünde",
+      "puan": 2.4,
+      "not": "Sektörlerin %18'ı 200G, %18'ı 50G üstünde",
       "agirlik": 15
      },
      "Bilanço": {
@@ -2908,13 +2920,13 @@
       "agirlik": 10
      },
      "Rotasyon": {
-      "puan": 7.2,
-      "not": "5 lider · 4 güçlenen · 9 zayıflayan",
+      "puan": 3.8,
+      "not": "6 lider · 3 güçlenen · 8 zayıflayan",
       "agirlik": 25
      },
      "Duyarlılık": {
-      "puan": 4.0,
-      "not": "VIX 24,48 · vade yapısı düz",
+      "puan": 2.0,
+      "not": "VIX 25,40 · vade yapısı düz",
       "agirlik": 15
      }
     }
@@ -2922,117 +2934,114 @@
    "endeksler": [
     {
      "sembol": "SPY",
-     "fiyat": 701.45,
-     "gun": -0.55,
-     "ay": -7.35,
-     "rsi": 35.4,
+     "fiyat": 688.57,
+     "gun": -1.27,
+     "ay": -8.72,
+     "rsi": 31.3,
      "ma": {
-      "10": 722.57,
-      "21": 724.16,
-      "50": 747.56,
-      "200": 735.41
+      "10": 717.12,
+      "21": 720.83,
+      "50": 745.75,
+      "200": 735.4
      },
      "ma_ust": [],
      "evre": 3,
      "evre_ad": "Evre 3 · Tepe",
-     "zirveden": -9.97
+     "zirveden": -11.62
     },
     {
      "sembol": "QQQ",
-     "fiyat": 637.01,
-     "gun": -0.56,
-     "ay": -7.43,
-     "rsi": 42.0,
+     "fiyat": 626.53,
+     "gun": -0.83,
+     "ay": -7.85,
+     "rsi": 39.3,
      "ma": {
-      "10": 652.06,
-      "21": 650.69,
-      "50": 686.45,
-      "200": 686.26
+      "10": 647.19,
+      "21": 647.9,
+      "50": 683.75,
+      "200": 686.33
      },
      "ma_ust": [],
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "zirveden": -16.15
+     "zirveden": -17.52
     },
     {
      "sembol": "DIA",
-     "fiyat": 487.22,
-     "gun": -0.61,
-     "ay": -6.75,
-     "rsi": 34.5,
+     "fiyat": 477.56,
+     "gun": -1.6,
+     "ay": -8.71,
+     "rsi": 29.8,
      "ma": {
-      "10": 502.96,
-      "21": 502.91,
-      "50": 512.71,
-      "200": 508.15
+      "10": 499.61,
+      "21": 500.65,
+      "50": 511.98,
+      "200": 508.08
      },
      "ma_ust": [],
      "evre": 3,
      "evre_ad": "Evre 3 · Tepe",
-     "zirveden": -10.24
+     "zirveden": -12.02
     },
     {
      "sembol": "IWM",
-     "fiyat": 262.08,
-     "gun": -0.44,
-     "ay": -5.88,
-     "rsi": 37.2,
+     "fiyat": 256.57,
+     "gun": -1.67,
+     "ay": -7.56,
+     "rsi": 32.5,
      "ma": {
-      "10": 270.88,
-      "21": 269.93,
-      "50": 274.58,
-      "200": 280.07
+      "10": 268.87,
+      "21": 268.87,
+      "50": 274.02,
+      "200": 280.03
      },
      "ma_ust": [],
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "zirveden": -14.1
+     "zirveden": -15.9
     },
     {
      "sembol": "RSP",
-     "fiyat": 211.3,
-     "gun": -0.29,
-     "ay": -4.27,
-     "rsi": 38.6,
+     "fiyat": 207.44,
+     "gun": -1.33,
+     "ay": -6.2,
+     "rsi": 32.8,
      "ma": {
-      "10": 216.72,
-      "21": 216.01,
-      "50": 216.29,
+      "10": 215.5,
+      "21": 215.3,
+      "50": 216.2,
       "200": 210.23
      },
-     "ma_ust": [
-      200
-     ],
+     "ma_ust": [],
      "evre": 3,
      "evre_ad": "Evre 3 · Tepe",
-     "zirveden": -5.39
+     "zirveden": -7.12
     },
     {
      "sembol": "SMH",
-     "fiyat": 421.32,
-     "gun": -1.34,
-     "ay": -16.03,
-     "rsi": 41.5,
+     "fiyat": 409.58,
+     "gun": -1.28,
+     "ay": -15.85,
+     "rsi": 39.3,
      "ma": {
-      "10": 437.63,
-      "21": 442.42,
-      "50": 502.23,
-      "200": 527.23
+      "10": 431.24,
+      "21": 438.44,
+      "50": 497.61,
+      "200": 527.21
      },
      "ma_ust": [],
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "zirveden": -37.01
+     "zirveden": -38.77
     }
    ],
    "grafikler": [
     {
      "sembol": "SPY",
-     "fiyat": 701.4450073242188,
-     "gun": -0.55,
+     "fiyat": 688.5700073242188,
+     "gun": -1.27,
      "seriler": {
       "Fiyat": [
-       773.5,
        773.38,
        767.81,
        767.18,
@@ -3091,10 +3100,10 @@
        724.75,
        703.5,
        705.29,
-       701.45
+       697.43,
+       688.57
       ],
       "10G": [
-       762.06,
        762.8,
        763.34,
        764.28,
@@ -3153,10 +3162,10 @@
        729.34,
        728.02,
        725.71,
-       722.57
+       722.16,
+       717.12
       ],
       "21G": [
-       764.74,
        765.11,
        765.31,
        765.37,
@@ -3215,10 +3224,10 @@
        731.62,
        729.4,
        726.81,
-       724.16
+       723.97,
+       720.83
       ],
       "50G": [
-       760.1,
        760.59,
        760.91,
        761.15,
@@ -3277,10 +3286,10 @@
        751.28,
        750.09,
        748.92,
-       747.56
+       747.47,
+       745.75
       ],
       "200G": [
-       716.74,
        717.19,
        717.61,
        718.01,
@@ -3339,28 +3348,28 @@
        735.21,
        735.26,
        735.34,
-       735.41
+       735.39,
+       735.4
       ]
      },
      "son": {
-      "Fiyat": 701.45,
-      "10G": 722.57,
-      "21G": 724.16,
-      "50G": 747.56,
-      "200G": 735.41
+      "Fiyat": 688.57,
+      "10G": 717.12,
+      "21G": 720.83,
+      "50G": 745.75,
+      "200G": 735.4
      },
-     "okuma": "SPY 701,45 ile tüm ana ortalamaların altında. Ortalama dizilimi karışık.",
-     "ilk_tarih": "21.09",
-     "orta_tarih": "02.11",
-     "son_tarih": "14.12"
+     "okuma": "SPY 688,57 ile tüm ana ortalamaların altında. Ortalama dizilimi karışık.",
+     "ilk_tarih": "22.09",
+     "orta_tarih": "03.11",
+     "son_tarih": "15.12"
     },
     {
      "sembol": "QQQ",
-     "fiyat": 637.010009765625,
-     "gun": -0.56,
+     "fiyat": 626.530029296875,
+     "gun": -0.83,
      "seriler": {
       "Fiyat": [
-       741.47,
        747.46,
        741.21,
        741.1,
@@ -3419,10 +3428,10 @@
        653.69,
        632.6,
        640.57,
-       637.01
+       631.8,
+       626.53
       ],
       "10G": [
-       715.65,
        718.56,
        721.05,
        724.29,
@@ -3481,10 +3490,10 @@
        655.35,
        655.22,
        654.17,
-       652.06
+       651.54,
+       647.19
       ],
       "21G": [
-       714.58,
        716.2,
        717.86,
        719.31,
@@ -3543,10 +3552,10 @@
        657.5,
        655.49,
        653.12,
-       650.69
+       650.44,
+       647.9
       ],
       "50G": [
-       710.27,
        710.98,
        711.42,
        711.88,
@@ -3605,10 +3614,10 @@
        692.87,
        690.73,
        688.7,
-       686.45
+       686.34,
+       683.75
       ],
       "200G": [
-       663.2,
        663.82,
        664.41,
        664.99,
@@ -3667,28 +3676,28 @@
        685.88,
        685.95,
        686.11,
-       686.26
+       686.23,
+       686.33
       ]
      },
      "son": {
-      "Fiyat": 637.01,
-      "10G": 652.06,
-      "21G": 650.69,
-      "50G": 686.45,
-      "200G": 686.26
+      "Fiyat": 626.53,
+      "10G": 647.19,
+      "21G": 647.9,
+      "50G": 683.75,
+      "200G": 686.33
      },
-     "okuma": "QQQ 637,01 ile tüm ana ortalamaların altında. Ortalama dizilimi karışık.",
-     "ilk_tarih": "21.09",
-     "orta_tarih": "02.11",
-     "son_tarih": "14.12"
+     "okuma": "QQQ 626,53 ile tüm ana ortalamaların altında. Ortalamalar ters sıralı — dizilim ayı tarafında.",
+     "ilk_tarih": "22.09",
+     "orta_tarih": "03.11",
+     "son_tarih": "15.12"
     },
     {
      "sembol": "SMH",
-     "fiyat": 421.32000732421875,
-     "gun": -1.34,
+     "fiyat": 409.5799865722656,
+     "gun": -1.28,
      "seriler": {
       "Fiyat": [
-       596.03,
        607.46,
        601.41,
        600.52,
@@ -3747,10 +3756,10 @@
        435.76,
        413.49,
        427.03,
-       421.32
+       414.88,
+       409.58
       ],
       "10G": [
-       563.56,
        566.94,
        569.65,
        573.67,
@@ -3809,10 +3818,10 @@
        442.62,
        441.73,
        440.42,
-       437.63
+       436.99,
+       431.24
       ],
       "21G": [
-       559.64,
        561.88,
        564.48,
        566.61,
@@ -3871,10 +3880,10 @@
        453.4,
        450.06,
        446.25,
-       442.42
+       442.11,
+       438.44
       ],
       "50G": [
-       564.48,
        564.92,
        564.94,
        565.14,
@@ -3933,10 +3942,10 @@
        514.14,
        510.23,
        506.41,
-       502.23
+       502.1,
+       497.61
       ],
       "200G": [
-       488.5,
        489.71,
        490.91,
        492.09,
@@ -3995,28 +4004,28 @@
        527.14,
        527.08,
        527.15,
-       527.23
+       527.2,
+       527.21
       ]
      },
      "son": {
-      "Fiyat": 421.32,
-      "10G": 437.63,
-      "21G": 442.42,
-      "50G": 502.23,
-      "200G": 527.23
+      "Fiyat": 409.58,
+      "10G": 431.24,
+      "21G": 438.44,
+      "50G": 497.61,
+      "200G": 527.21
      },
-     "okuma": "SMH 421,32 ile tüm ana ortalamaların altında. Ortalamalar ters sıralı — dizilim ayı tarafında.",
-     "ilk_tarih": "21.09",
-     "orta_tarih": "02.11",
-     "son_tarih": "14.12"
+     "okuma": "SMH 409,58 ile tüm ana ortalamaların altında. Ortalamalar ters sıralı — dizilim ayı tarafında.",
+     "ilk_tarih": "22.09",
+     "orta_tarih": "03.11",
+     "son_tarih": "15.12"
     },
     {
      "sembol": "IWM",
-     "fiyat": 262.0799865722656,
-     "gun": -0.44,
+     "fiyat": 256.57000732421875,
+     "gun": -1.67,
      "seriler": {
       "Fiyat": [
-       285.58,
        287.21,
        281.92,
        281.66,
@@ -4075,10 +4084,10 @@
        272.44,
        264.13,
        263.25,
-       262.08
+       260.92,
+       256.57
       ],
       "10G": [
-       287.4,
        286.65,
        285.78,
        285.18,
@@ -4137,10 +4146,10 @@
        273.56,
        273.09,
        272.03,
-       270.88
+       270.77,
+       268.87
       ],
       "21G": [
-       292.16,
        291.55,
        290.79,
        289.95,
@@ -4199,10 +4208,10 @@
        272.43,
        271.65,
        270.71,
-       269.93
+       269.87,
+       268.87
       ],
       "50G": [
-       294.93,
        294.81,
        294.56,
        294.28,
@@ -4261,10 +4270,10 @@
        275.56,
        275.28,
        274.97,
-       274.58
+       274.55,
+       274.02
       ],
       "200G": [
-       275.03,
        275.22,
        275.37,
        275.53,
@@ -4323,321 +4332,322 @@
        280.09,
        280.08,
        280.07,
-       280.07
+       280.07,
+       280.03
       ]
      },
      "son": {
-      "Fiyat": 262.08,
-      "10G": 270.88,
-      "21G": 269.93,
-      "50G": 274.58,
-      "200G": 280.07
+      "Fiyat": 256.57,
+      "10G": 268.87,
+      "21G": 268.87,
+      "50G": 274.02,
+      "200G": 280.03
      },
-     "okuma": "IWM 262,08 ile tüm ana ortalamaların altında. Ortalama dizilimi karışık.",
-     "ilk_tarih": "21.09",
-     "orta_tarih": "02.11",
-     "son_tarih": "14.12"
+     "okuma": "IWM 256,57 ile tüm ana ortalamaların altında. Ortalama dizilimi karışık.",
+     "ilk_tarih": "22.09",
+     "orta_tarih": "03.11",
+     "son_tarih": "15.12"
     }
    ],
    "rotasyon": [
     {
      "sembol": "XBI",
-     "trend": 8.62,
-     "mom": 0.31,
+     "trend": 9.32,
+     "mom": 1.97,
      "kadran": "lider",
      "kadran_ad": "Lider",
-     "rel_1a": 10.9,
-     "rel_3a": 9.0,
-     "rel_6a": 21.8,
+     "rel_1a": 11.7,
+     "rel_3a": 9.2,
+     "rel_6a": 22.8,
      "evre": 2,
      "evre_ad": "Evre 2 · Yükseliş",
-     "sma200": 145.91184989929198,
-     "fiyat": 156.54,
+     "sma200": 146.05089988708497,
+     "fiyat": 155.01,
      "skor": 100
     },
     {
      "sembol": "XLV",
-     "trend": 5.23,
-     "mom": -0.95,
-     "kadran": "zayif",
-     "kadran_ad": "Zayıflayan",
-     "rel_1a": 2.5,
-     "rel_3a": 13.9,
-     "rel_6a": 23.9,
+     "trend": 5.19,
+     "mom": 1.57,
+     "kadran": "lider",
+     "kadran_ad": "Lider",
+     "rel_1a": 1.9,
+     "rel_3a": 13.5,
+     "rel_6a": 23.2,
      "evre": 2,
      "evre_ad": "Evre 2 · Yükseliş",
-     "sma200": 162.77055068969727,
-     "fiyat": 178.64,
+     "sma200": 162.85615013122558,
+     "fiyat": 175.89,
      "skor": 95
     },
     {
      "sembol": "XLP",
      "trend": 6.5,
-     "mom": -1.3,
-     "kadran": "zayif",
-     "kadran_ad": "Zayıflayan",
-     "rel_1a": 5.3,
-     "rel_3a": 13.9,
-     "rel_6a": 11.4,
+     "mom": 0.71,
+     "kadran": "lider",
+     "kadran_ad": "Lider",
+     "rel_1a": 3.9,
+     "rel_3a": 14.2,
+     "rel_6a": 10.9,
      "evre": 2,
      "evre_ad": "Evre 2 · Yükseliş",
-     "sma200": 85.23154998779297,
-     "fiyat": 89.19,
+     "sma200": 85.22680000305176,
+     "fiyat": 87.9,
      "skor": 90
     },
     {
      "sembol": "XLRE",
-     "trend": 7.96,
-     "mom": 2.33,
+     "trend": 8.99,
+     "mom": 4.68,
      "kadran": "lider",
      "kadran_ad": "Lider",
-     "rel_1a": 6.0,
-     "rel_3a": 9.0,
-     "rel_6a": 4.3,
+     "rel_1a": 6.8,
+     "rel_3a": 10.3,
+     "rel_6a": 4.7,
      "evre": 1,
      "evre_ad": "Evre 1 · Taban",
-     "sma200": 43.58277503967285,
-     "fiyat": 43.74,
+     "sma200": 43.579700050354006,
+     "fiyat": 43.51,
      "skor": 85
     },
     {
      "sembol": "XLC",
-     "trend": 8.36,
-     "mom": 3.86,
+     "trend": 8.79,
+     "mom": 3.63,
      "kadran": "lider",
      "kadran_ad": "Lider",
-     "rel_1a": 9.1,
-     "rel_3a": 3.3,
-     "rel_6a": 4.6,
+     "rel_1a": 8.1,
+     "rel_3a": 4.3,
+     "rel_6a": 4.4,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 111.47234981536866,
-     "fiyat": 109.4,
+     "sma200": 111.4202997970581,
+     "fiyat": 108.01,
      "skor": 80
     },
     {
      "sembol": "XLY",
-     "trend": 5.65,
-     "mom": -2.33,
+     "trend": 5.52,
+     "mom": -2.28,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
-     "rel_1a": 3.3,
-     "rel_3a": 11.6,
-     "rel_6a": 4.6,
+     "rel_1a": 3.5,
+     "rel_3a": 11.8,
+     "rel_6a": 4.2,
      "evre": 1,
      "evre_ad": "Evre 1 · Taban",
-     "sma200": 115.43964992523193,
-     "fiyat": 115.58,
+     "sma200": 115.43009994506836,
+     "fiyat": 113.66,
      "skor": 75
     },
     {
      "sembol": "XLU",
-     "trend": 4.79,
-     "mom": -1.77,
+     "trend": 5.48,
+     "mom": -0.73,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
      "rel_1a": 3.8,
-     "rel_3a": 9.6,
-     "rel_6a": 1.5,
+     "rel_3a": 10.1,
+     "rel_6a": 1.2,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 44.165224933624266,
-     "fiyat": 42.26,
+     "sma200": 44.137299938201906,
+     "fiyat": 41.89,
      "skor": 70
     },
     {
-     "sembol": "RSP",
-     "trend": 4.01,
-     "mom": -0.42,
-     "kadran": "zayif",
-     "kadran_ad": "Zayıflayan",
-     "rel_1a": 3.1,
-     "rel_3a": 6.1,
-     "rel_6a": 6.3,
+     "sembol": "IGV",
+     "trend": 1.77,
+     "mom": 3.93,
+     "kadran": "lider",
+     "kadran_ad": "Lider",
+     "rel_1a": 4.2,
+     "rel_3a": 0.7,
+     "rel_6a": 14.0,
      "evre": 3,
      "evre_ad": "Evre 3 · Tepe",
-     "sma200": 210.22539993286134,
-     "fiyat": 211.3,
+     "sma200": 95.76194999694825,
+     "fiyat": 96.6,
      "skor": 65
     },
     {
-     "sembol": "ITB",
-     "trend": 4.3,
-     "mom": -5.01,
+     "sembol": "RSP",
+     "trend": 3.82,
+     "mom": -0.02,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
-     "rel_1a": 3.3,
-     "rel_3a": 8.3,
-     "rel_6a": -0.3,
-     "evre": 4,
-     "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 94.06637550354004,
-     "fiyat": 89.95,
+     "rel_1a": 2.5,
+     "rel_3a": 6.4,
+     "rel_6a": 6.0,
+     "evre": 3,
+     "evre_ad": "Evre 3 · Tepe",
+     "sma200": 210.2342999267578,
+     "fiyat": 207.44,
      "skor": 60
     },
     {
-     "sembol": "IGV",
-     "trend": 0.02,
-     "mom": 2.47,
-     "kadran": "lider",
-     "kadran_ad": "Lider",
-     "rel_1a": 2.7,
-     "rel_3a": -1.0,
-     "rel_6a": 11.4,
-     "evre": 3,
-     "evre_ad": "Evre 3 · Tepe",
-     "sma200": 95.69649997711181,
-     "fiyat": 96.74,
+     "sembol": "XLI",
+     "trend": 3.3,
+     "mom": -0.56,
+     "kadran": "zayif",
+     "kadran_ad": "Zayıflayan",
+     "rel_1a": 3.0,
+     "rel_3a": 3.0,
+     "rel_6a": -3.3,
+     "evre": 4,
+     "evre_ad": "Evre 4 · Düşüş",
+     "sma200": 172.55599983215333,
+     "fiyat": 159.19,
      "skor": 55
     },
     {
-     "sembol": "XLI",
-     "trend": 3.88,
-     "mom": 0.95,
-     "kadran": "lider",
-     "kadran_ad": "Lider",
-     "rel_1a": 3.5,
-     "rel_3a": 3.9,
-     "rel_6a": -1.8,
-     "evre": 4,
-     "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 172.65834983825684,
-     "fiyat": 162.91,
+     "sembol": "XLF",
+     "trend": 1.72,
+     "mom": -2.18,
+     "kadran": "zayif",
+     "kadran_ad": "Zayıflayan",
+     "rel_1a": -1.3,
+     "rel_3a": 3.1,
+     "rel_6a": 5.4,
+     "evre": 3,
+     "evre_ad": "Evre 3 · Tepe",
+     "sma200": 54.30375003814697,
+     "fiyat": 52.81,
      "skor": 50
     },
     {
      "sembol": "XLB",
-     "trend": 2.72,
-     "mom": -2.45,
+     "trend": 1.54,
+     "mom": -2.3,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
-     "rel_1a": 1.7,
-     "rel_3a": 4.7,
-     "rel_6a": 1.1,
+     "rel_1a": 0.6,
+     "rel_3a": 4.0,
+     "rel_6a": -0.7,
      "evre": 1,
      "evre_ad": "Evre 1 · Taban",
-     "sma200": 51.10125001907349,
-     "fiyat": 49.38,
+     "sma200": 51.07360000610352,
+     "fiyat": 48.0,
      "skor": 45
     },
     {
-     "sembol": "XLF",
-     "trend": 1.96,
-     "mom": -2.99,
+     "sembol": "ITB",
+     "trend": 1.05,
+     "mom": -5.46,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
-     "rel_1a": -0.2,
-     "rel_3a": 2.1,
-     "rel_6a": 7.6,
-     "evre": 3,
-     "evre_ad": "Evre 3 · Tepe",
-     "sma200": 54.29700002670288,
-     "fiyat": 53.82,
+     "rel_1a": -0.1,
+     "rel_3a": 6.0,
+     "rel_6a": -4.5,
+     "evre": 4,
+     "evre_ad": "Evre 4 · Düşüş",
+     "sma200": 93.96440002441406,
+     "fiyat": 85.73,
      "skor": 40
     },
     {
      "sembol": "XLE",
-     "trend": -2.92,
-     "mom": -2.75,
+     "trend": -3.82,
+     "mom": -4.1,
      "kadran": "geride",
      "kadran_ad": "Geride",
-     "rel_1a": -1.6,
-     "rel_3a": -3.8,
-     "rel_6a": 12.5,
+     "rel_1a": -3.6,
+     "rel_3a": -2.4,
+     "rel_6a": 11.1,
      "evre": 3,
      "evre_ad": "Evre 3 · Tepe",
-     "sma200": 60.26517496109009,
-     "fiyat": 58.56,
+     "sma200": 60.26339994430542,
+     "fiyat": 56.96,
      "skor": 35
     },
     {
      "sembol": "IWM",
-     "trend": 1.68,
-     "mom": -0.37,
+     "trend": 1.36,
+     "mom": -0.53,
      "kadran": "zayif",
      "kadran_ad": "Zayıflayan",
-     "rel_1a": 1.5,
-     "rel_3a": -0.7,
-     "rel_6a": -4.0,
+     "rel_1a": 1.2,
+     "rel_3a": -1.0,
+     "rel_6a": -3.9,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 280.073051071167,
-     "fiyat": 262.08,
+     "sma200": 280.0310512542725,
+     "fiyat": 256.57,
      "skor": 30
     },
     {
      "sembol": "GRID",
-     "trend": -0.68,
-     "mom": 2.9,
+     "trend": -0.13,
+     "mom": 1.15,
      "kadran": "gucl",
      "kadran_ad": "Güçlenen",
-     "rel_1a": 1.5,
-     "rel_3a": -4.7,
-     "rel_6a": -14.0,
+     "rel_1a": 2.2,
+     "rel_3a": -5.4,
+     "rel_6a": -13.8,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 176.92062477111816,
-     "fiyat": 151.96,
+     "sma200": 176.78309967041017,
+     "fiyat": 149.76,
      "skor": 25
     },
     {
      "sembol": "BOTZ",
-     "trend": -1.26,
-     "mom": 0.99,
+     "trend": -0.01,
+     "mom": 2.69,
      "kadran": "gucl",
      "kadran_ad": "Güçlenen",
-     "rel_1a": 1.5,
-     "rel_3a": -7.2,
-     "rel_6a": -15.6,
+     "rel_1a": 2.7,
+     "rel_3a": -6.8,
+     "rel_6a": -14.3,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 35.46052515029907,
-     "fiyat": 29.57,
+     "sma200": 35.415425157547,
+     "fiyat": 29.34,
      "skor": 20
     },
     {
      "sembol": "XLK",
-     "trend": -5.3,
-     "mom": 2.66,
+     "trend": -5.0,
+     "mom": 1.42,
      "kadran": "gucl",
      "kadran_ad": "Güçlenen",
-     "rel_1a": -3.5,
-     "rel_3a": -8.3,
-     "rel_6a": -12.2,
+     "rel_1a": -2.0,
+     "rel_3a": -8.7,
+     "rel_6a": -10.2,
      "evre": 1,
      "evre_ad": "Evre 1 · Taban",
-     "sma200": 172.72690002441405,
-     "fiyat": 154.89,
+     "sma200": 172.7807000732422,
+     "fiyat": 152.0,
      "skor": 15
     },
     {
      "sembol": "KRE",
-     "trend": -5.68,
-     "mom": -6.58,
+     "trend": -6.48,
+     "mom": -5.78,
      "kadran": "geride",
      "kadran_ad": "Geride",
-     "rel_1a": -7.2,
-     "rel_3a": -9.0,
-     "rel_6a": -7.2,
+     "rel_1a": -8.5,
+     "rel_3a": -8.5,
+     "rel_6a": -8.7,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 70.90634977340699,
-     "fiyat": 61.94,
+     "sma200": 70.86679977416992,
+     "fiyat": 60.24,
      "skor": 10
     },
     {
      "sembol": "SMH",
-     "trend": -10.34,
-     "mom": 2.98,
-     "kadran": "gucl",
-     "kadran_ad": "Güçlenen",
-     "rel_1a": -8.7,
-     "rel_3a": -14.9,
-     "rel_6a": -27.8,
+     "trend": -10.6,
+     "mom": -0.34,
+     "kadran": "geride",
+     "kadran_ad": "Geride",
+     "rel_1a": -7.1,
+     "rel_3a": -16.2,
+     "rel_6a": -25.3,
      "evre": 4,
      "evre_ad": "Evre 4 · Düşüş",
-     "sma200": 527.2278007507324,
-     "fiyat": 421.32,
+     "sma200": 527.2115505981445,
+     "fiyat": 409.58,
      "skor": 5
     }
    ],
@@ -4647,13 +4657,12 @@
       "sembol": "^IXIC",
       "ad": "Nasdaq",
       "genel": true,
-      "hacim": 4201552000.0,
-      "degisim": -61.0,
-      "fark": -6572928000.0,
-      "oran": 45,
+      "hacim": 8650477000.0,
+      "degisim": -0.24,
+      "fark": -20643000.0,
+      "oran": 93,
       "medyan": 9298685000.0,
       "bars": [
-       9208530000.0,
        9679270000.0,
        8260670000.0,
        10558810000.0,
@@ -4672,22 +4681,22 @@
        9044900000.0,
        9375210000.0,
        10774480000.0,
-       4201552000.0
+       8671120000.0,
+       8650477000.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -0.51
+      "tarih": "2026-12-15",
+      "fiyat_gun": -0.87
      },
      {
       "sembol": "^NYA",
       "ad": "NYSE",
       "genel": true,
-      "hacim": 6409710000.0,
-      "degisim": 18.24,
-      "fark": 988690000.0,
-      "oran": 121,
-      "medyan": 5316120000.0,
+      "hacim": 5560250000.0,
+      "degisim": -13.25,
+      "fark": -849460000.0,
+      "oran": 103,
+      "medyan": 5400115000.0,
       "bars": [
-       4372990000.0,
        5152460000.0,
        5165100000.0,
        5388180000.0,
@@ -4706,22 +4715,22 @@
        4994790000.0,
        5412050000.0,
        5421020000.0,
-       6409710000.0
+       6409710000.0,
+       5560250000.0
       ],
-      "tarih": "2026-12-11",
-      "fiyat_gun": -0.72
+      "tarih": "2026-12-14",
+      "fiyat_gun": -1.42
      },
      {
       "sembol": "SPY",
       "ad": "SPY",
       "genel": false,
-      "hacim": 19715244.0,
-      "degisim": -67.74,
-      "fark": -41389656.0,
-      "oran": 35,
+      "hacim": 73814919.0,
+      "degisim": 42.53,
+      "fark": 22027319.0,
+      "oran": 129,
       "medyan": 57006000.0,
       "bars": [
-       69207300.0,
        71636300.0,
        51804800.0,
        76702600.0,
@@ -4739,23 +4748,23 @@
        33818600.0,
        46578800.0,
        69841500.0,
-       61104900.0,
-       19715244.0
+       61188900.0,
+       51787600.0,
+       73814919.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -0.55
+      "tarih": "2026-12-15",
+      "fiyat_gun": -1.27
      },
      {
       "sembol": "QQQ",
       "ad": "QQQ",
       "genel": false,
-      "hacim": 21549588.0,
-      "degisim": -60.7,
-      "fark": -33289912.0,
-      "oran": 43,
+      "hacim": 39751893.0,
+      "degisim": 2.05,
+      "fark": 798993.0,
+      "oran": 79,
       "medyan": 50205000.0,
       "bars": [
-       43577000.0,
        55693800.0,
        45145700.0,
        71465400.0,
@@ -4773,23 +4782,23 @@
        33117100.0,
        44792400.0,
        58733400.0,
-       54839500.0,
-       21549588.0
+       54955600.0,
+       38952900.0,
+       39751893.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -0.56
+      "tarih": "2026-12-15",
+      "fiyat_gun": -0.83
      },
      {
       "sembol": "SMH",
       "ad": "SMH",
       "genel": false,
-      "hacim": 4678102.0,
-      "degisim": -60.24,
-      "fark": -7088798.0,
-      "oran": 45,
+      "hacim": 7297933.0,
+      "degisim": -36.9,
+      "fark": -4266967.0,
+      "oran": 71,
       "medyan": 10314550.0,
       "bars": [
-       10038300.0,
        12251100.0,
        7168400.0,
        10590800.0,
@@ -4808,22 +4817,22 @@
        7900400.0,
        9849900.0,
        11766900.0,
-       4678102.0
+       11564900.0,
+       7297933.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -1.34
+      "tarih": "2026-12-15",
+      "fiyat_gun": -1.28
      },
      {
       "sembol": "RSP",
       "ad": "RSP",
       "genel": false,
-      "hacim": 5332698.0,
-      "degisim": -39.18,
-      "fark": -3435502.0,
-      "oran": 51,
+      "hacim": 10467533.0,
+      "degisim": 6.94,
+      "fark": 678933.0,
+      "oran": 99,
       "medyan": 10532300.0,
       "bars": [
-       10102000.0,
        12146500.0,
        12032300.0,
        14241300.0,
@@ -4842,22 +4851,22 @@
        8453900.0,
        12299300.0,
        8768200.0,
-       5332698.0
+       9788600.0,
+       10467533.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -0.29
+      "tarih": "2026-12-15",
+      "fiyat_gun": -1.33
      },
      {
       "sembol": "IWM",
       "ad": "IWM",
       "genel": false,
-      "hacim": 12469346.0,
-      "degisim": -57.29,
-      "fark": -16729154.0,
-      "oran": 52,
-      "medyan": 24182550.0,
+      "hacim": 25117009.0,
+      "degisim": -18.16,
+      "fark": -5572691.0,
+      "oran": 96,
+      "medyan": 26160650.0,
       "bars": [
-       25827500.0,
        29111900.0,
        22537600.0,
        31433100.0,
@@ -4876,18 +4885,19 @@
        26493800.0,
        32278000.0,
        29198500.0,
-       12469346.0
+       30689700.0,
+       25117009.0
       ],
-      "tarih": "2026-12-14",
-      "fiyat_gun": -0.44
+      "tarih": "2026-12-15",
+      "fiyat_gun": -1.67
      }
     ],
-    "sonuc": "İnce hacim — hareketin teyidi zayıf. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %73'i · SPY −%0,55.",
+    "sonuc": "Sessiz gün — ne alıcı ne satıcı baskın. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %97'i · SPY −%1,27.",
     "ton": "neu"
    },
    "momentum_stres": {
-    "mtum_vol": 38.32,
-    "spy_vol": 21.12,
+    "mtum_vol": 38.04,
+    "spy_vol": 21.03,
     "oran": 1.81,
     "etiket": "aşırı stres",
     "esikler": {
@@ -4896,19 +4906,19 @@
     }
    },
    "vix": {
-    "vix": 24.48,
-    "vix3m": 25.03,
+    "vix": 25.4,
+    "vix3m": 25.83,
     "oran": 0.98,
     "yapi": "düz"
    },
    "takvim": {
     "opex": "2026-12-18",
-    "opex_is_gunu": 4,
-    "opex_takvim_gunu": 4,
+    "opex_is_gunu": 2,
+    "opex_takvim_gunu": 2,
     "ceyreklik": true,
-    "pencere_acik": false,
+    "pencere_acik": true,
     "fomc": "2027-01-27",
-    "fomc_gun": 44
+    "fomc_gun": 42
    },
    "bilanco": {
     "kaynak_tarihi": "2026-09-25",
@@ -4924,7 +4934,7 @@
    "izleme": [
     {
      "seviye": "YÜKSEK",
-     "metin": "Kırık trend (Evre 4): XLC (200G 111,47), XLU (200G 44,17), ITB (200G 94,07), XLI (200G 172,66) — 200 günlük ortalama geri alınana kadar zayıf kadro sayılır."
+     "metin": "Kırık trend (Evre 4): XLC (200G 111,42), XLU (200G 44,14), XLI (200G 172,56), ITB (200G 93,96) — 200 günlük ortalama geri alınana kadar zayıf kadro sayılır."
     },
     {
      "seviye": "ORTA",
@@ -4932,31 +4942,35 @@
     },
     {
      "seviye": "İZLEME",
-     "metin": "SPY 50G (747,56) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "SPY 50G (745,75) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "QQQ 50G (686,45) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "QQQ 50G (683,75) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "DIA 50G (512,71) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "DIA 50G (511,98) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "IWM 50G (274,58) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "IWM 50G (274,02) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "RSP 50G (216,29) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "RSP 50G (216,20) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "SMH 50G (502,23) altında; üstüne dönüş geniş katılım teyidi olur."
+     "metin": "SMH 50G (497,61) altında; üstüne dönüş geniş katılım teyidi olur."
     },
     {
      "seviye": "İZLEME",
-     "metin": "Lider kadrana yeni girenler: XLRE."
+     "metin": "Lider kadrana yeni girenler: XLV, XLP."
+    },
+    {
+     "seviye": "İZLEME",
+     "metin": "Lider kadrodan çıkanlar: XLI."
     },
     {
      "seviye": "İZLEME",
@@ -4964,47 +4978,47 @@
     }
    ],
    "kayit": {
-    "saglik": 45,
+    "saglik": 31,
     "rotasyon": {
      "XBI": "lider",
-     "XLV": "zayif",
-     "XLP": "zayif",
+     "XLV": "lider",
+     "XLP": "lider",
      "XLRE": "lider",
      "XLC": "lider",
      "XLY": "zayif",
      "XLU": "zayif",
-     "RSP": "zayif",
-     "ITB": "zayif",
      "IGV": "lider",
-     "XLI": "lider",
-     "XLB": "zayif",
+     "RSP": "zayif",
+     "XLI": "zayif",
      "XLF": "zayif",
+     "XLB": "zayif",
+     "ITB": "zayif",
      "XLE": "geride",
      "IWM": "zayif",
      "GRID": "gucl",
      "BOTZ": "gucl",
      "XLK": "gucl",
      "KRE": "geride",
-     "SMH": "gucl"
+     "SMH": "geride"
     }
    }
   }
  },
  "yorum": {
-  "ozet": "Makro rejim skoru 43/100 ile 'Nötr / Karışık' bölgesinde. En zayıf ayak Risk İştahı (38), en güçlü ayak Enflasyon Riski (50).",
+  "ozet": "Makro rejim skoru 36/100 ile 'Risk Kapalı' bölgesinde. En zayıf ayak Risk İştahı (25), en güçlü ayak Enflasyon Riski (50).",
   "hikaye": [
-   "S&P 500 / 200G ortalama −4,76 ile kırmızı eşik 0'in altında. (Risk İştahı)",
-   "Sektörlerin 200G üstünde olanı 36 ile kırmızı eşik 40'in altında. (Risk İştahı)",
-   "Eşit ağırlık / S&P (3 ay) 6,63 ile yeşil eşiğin (0) iyi tarafında.",
+   "S&P 500 / 200G ortalama −6,52 ile kırmızı eşik 0'in altında. (Risk İştahı)",
+   "Sektörlerin 200G üstünde olanı 18 ile kırmızı eşik 40'in altında. (Risk İştahı)",
+   "Eşit ağırlık / S&P (3 ay) 7,01 ile yeşil eşiğin (0) iyi tarafında.",
    "Şu an geçerli senaryo: Yukarı · Faiz geri çekilir, baskı hafifler."
   ],
-  "teknik": "Teknik sağlık skoru 45/100 (Kararsız). En güçlü ayak Bilanço (10.0/10: HBK tutturma %86,9 (5Y ort. %78)), en zayıf ayak Momentum (0.0/10: Güçlü endeks yok · faktör stresi aşırı stres). İnce hacim — hareketin teyidi zayıf. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %73'i · SPY −%0,55.",
-  "portfoy": "Öne çıkan işaretler — SPCX: Geri çekilme bölgesi (zirveden %31) · VRT: Geri çekilme bölgesi (zirveden %54), 200G altında · NVDA: Geri çekilme bölgesi (zirveden %48), 200G altında · QCOM: Geri çekilme bölgesi (zirveden %40), 200G altında · ANTW: Geri çekilme bölgesi (zirveden %21) · RKLB: Geri çekilme bölgesi (zirveden %62), 200G altında · ISRG: Geri çekilme bölgesi (zirveden %30), 200G altında",
+  "teknik": "Teknik sağlık skoru 31/100 (Temkinli). En güçlü ayak Bilanço (10.0/10: HBK tutturma %86,9 (5Y ort. %78)), en zayıf ayak Momentum (0.0/10: Güçlü endeks yok · faktör stresi aşırı stres). Sessiz gün — ne alıcı ne satıcı baskın. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %97'i · SPY −%1,27.",
+  "portfoy": "Öne çıkan işaretler — SPCX: Geri çekilme bölgesi (zirveden %29) · VRT: Geri çekilme bölgesi (zirveden %55), 200G altında · NVDA: Geri çekilme bölgesi (zirveden %50), 200G altında, RSI 29 · aşırı satım · QCOM: Geri çekilme bölgesi (zirveden %42), 200G altında · ANTW: Geri çekilme bölgesi (zirveden %20) · RKLB: Geri çekilme bölgesi (zirveden %62), 200G altında · ISRG: Geri çekilme bölgesi (zirveden %32), 200G altında",
   "izle": [
-   "Dolar Endeksi (DXY) şu an 105,89; Yukarı senaryosu için < 99.",
-   "10Y Hazine şu an 4,85; Baz senaryosu için 5,05–5,30 arası.",
-   "10Y Hazine şu an 4,85; Aşağı senaryosu için > 5,30.",
-   "Brent şu an 85,25; Aşağı senaryosu için > 110."
+   "Dolar Endeksi (DXY) şu an 105,81; Yukarı senaryosu için < 99.",
+   "10Y Hazine şu an 4,84; Baz senaryosu için 5,05–5,30 arası.",
+   "10Y Hazine şu an 4,84; Aşağı senaryosu için > 5,30.",
+   "Brent şu an 81,83; Aşağı senaryosu için > 110."
   ],
   "kaynak": "şablon"
  }
