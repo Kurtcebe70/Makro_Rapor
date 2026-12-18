@@ -2848,5 +2848,55 @@
 "KRE": "geride",
 "SMH": "gucl"
 }
+},
+"2026-12-18": {
+"skor": 36,
+"etiket": "Risk Kapalı",
+"sinyal": {
+"us10y": 0,
+"dxy": -1,
+"vix": 0,
+"spx_vs_200": -1,
+"breadth": -1,
+"rsp_rel_3m": 1,
+"brent": 0
+},
+"deger": {
+"spx": 7196.6001,
+"ndx": 24420.1797,
+"dji": 48973.7891,
+"rut": 2667.8601,
+"vix": 21.13,
+"move": 87.84,
+"wti": 80.23,
+"brent": 86.97,
+"gold": 3688.0,
+"btc": 44579.1602,
+"us10y": 4.971,
+"dxy": 106.054
+},
+"saglik": 47,
+"rotasyon": {
+"XBI": "zayif",
+"IGV": "lider",
+"XLV": "zayif",
+"XLC": "lider",
+"XLRE": "lider",
+"XLP": "zayif",
+"XLY": "zayif",
+"RSP": "zayif",
+"XLU": "zayif",
+"XLF": "geride",
+"XLI": "zayif",
+"XLE": "geride",
+"XLB": "geride",
+"IWM": "zayif",
+"BOTZ": "lider",
+"XLK": "gucl",
+"GRID": "lider",
+"ITB": "geride",
+"SMH": "gucl",
+"KRE": "geride"
+}
 }
 }
