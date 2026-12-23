@@ -1,6 +1,6 @@
 {
  "analiz": {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-23",
   "metrics": {
    "spx": {
     "anahtar": "spx",
@@ -472,16 +472,16 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:^VIX",
     "ok": true,
-    "deger": 17.59,
+    "deger": 17.32,
     "onceki": 17.0,
-    "tarih": "2026-12-22",
+    "tarih": "2026-12-23",
     "onceki_tarih": "2026-12-21",
-    "degisim": 0.59,
+    "degisim": 0.32,
     "degisim_birim": "Δ",
     "yil_min": 13.47,
     "yil_max": 35.89,
-    "yil_konum": 18,
-    "z": 0.3,
+    "yil_konum": 17,
+    "z": 0.2,
     "bayat": false,
     "spark": [
      14.89,
@@ -573,7 +573,7 @@
      20.38,
      17.39,
      17.0,
-     17.59
+     17.32
     ]
    },
    "move": {
@@ -701,19 +701,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:CL=F",
     "ok": true,
-    "deger": 82.29,
-    "onceki": 81.94,
-    "tarih": "2026-12-22",
-    "onceki_tarih": "2026-12-21",
-    "degisim": 0.43,
+    "deger": 82.54,
+    "onceki": 84.34,
+    "tarih": "2026-12-23",
+    "onceki_tarih": "2026-12-22",
+    "degisim": -2.13,
     "degisim_birim": "%",
     "yil_min": 55.99,
     "yil_max": 112.95,
-    "yil_konum": 46,
-    "z": 0.1,
+    "yil_konum": 47,
+    "z": -0.6,
     "bayat": false,
     "spark": [
-     84.5,
      84.94,
      85.83,
      87.83,
@@ -802,7 +801,8 @@
      81.51,
      81.25,
      81.94,
-     82.29
+     84.34,
+     82.54
     ]
    },
    "brent": {
@@ -816,19 +816,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:BZ=F",
     "ok": true,
-    "deger": 89.24,
-    "onceki": 90.61,
-    "tarih": "2026-12-22",
-    "onceki_tarih": "2026-12-21",
-    "degisim": -1.51,
+    "deger": 89.27,
+    "onceki": 93.9,
+    "tarih": "2026-12-23",
+    "onceki_tarih": "2026-12-22",
+    "degisim": -4.93,
     "degisim_birim": "%",
     "yil_min": 59.96,
     "yil_max": 118.35,
     "yil_konum": 50,
-    "z": -0.4,
+    "z": -1.4,
     "bayat": false,
     "spark": [
-     90.87,
      91.02,
      91.62,
      93.78,
@@ -917,7 +916,8 @@
      89.66,
      90.02,
      90.61,
-     89.24
+     93.9,
+     89.27
     ]
    },
    "gold": {
@@ -931,19 +931,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:GC=F",
     "ok": true,
-    "deger": 3612.7,
-    "onceki": 3635.8999,
-    "tarih": "2026-12-22",
-    "onceki_tarih": "2026-12-21",
-    "degisim": -0.64,
+    "deger": 3622.2,
+    "onceki": 3607.3,
+    "tarih": "2026-12-23",
+    "onceki_tarih": "2026-12-22",
+    "degisim": 0.41,
     "degisim_birim": "%",
     "yil_min": 3515.3999,
     "yil_max": 5318.3999,
-    "yil_konum": 5,
-    "z": -0.3,
+    "yil_konum": 6,
+    "z": 0.2,
     "bayat": false,
     "spark": [
-     4473.7002,
      4420.6001,
      4545.2998,
      4571.3999,
@@ -1032,7 +1031,8 @@
      3734.6001,
      3677.8999,
      3635.8999,
-     3612.7
+     3607.3,
+     3622.2
     ]
    },
    "btc": {
@@ -1046,19 +1046,18 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:BTC-USD",
     "ok": true,
-    "deger": 45611.0,
-    "onceki": 44984.3203,
-    "tarih": "2026-12-22",
-    "onceki_tarih": "2026-12-21",
-    "degisim": 1.39,
+    "deger": 47258.5586,
+    "onceki": 47983.5195,
+    "tarih": "2026-12-23",
+    "onceki_tarih": "2026-12-22",
+    "degisim": -1.51,
     "degisim_birim": "%",
     "yil_min": 43018.3359,
     "yil_max": 96929.3281,
-    "yil_konum": 5,
-    "z": 0.5,
+    "yil_konum": 8,
+    "z": -0.6,
     "bayat": false,
     "spark": [
-     84379.0625,
      84034.9219,
      84406.4531,
      84458.0859,
@@ -1147,7 +1146,8 @@
      47046.8398,
      46406.3281,
      44984.3203,
-     45611.0
+     47983.5195,
+     47258.5586
     ]
    },
    "fedfunds": {
@@ -1333,16 +1333,16 @@
     "hizli": true,
     "kaynak_kullanilan": "yahoo:DX-Y.NYB",
     "ok": true,
-    "deger": 106.063,
+    "deger": 106.287,
     "onceki": 106.16,
-    "tarih": "2026-12-22",
+    "tarih": "2026-12-23",
     "onceki_tarih": "2026-12-21",
-    "degisim": -0.09,
+    "degisim": 0.12,
     "degisim_birim": "%",
     "yil_min": 96.22,
     "yil_max": 106.62,
-    "yil_konum": 95,
-    "z": -0.3,
+    "yil_konum": 97,
+    "z": 0.4,
     "bayat": false,
     "spark": [
      99.64,
@@ -1434,7 +1434,7 @@
      106.05,
      106.29,
      106.16,
-     106.063
+     106.287
     ]
    },
    "walcl": {
@@ -1783,12 +1783,12 @@
      "yesil_alti": 100,
      "kirmizi_ustu": 106,
      "ad": "Dolar Endeksi (DXY)",
-     "deger": 106.063,
+     "deger": 106.287,
      "puan": -1,
      "yesil": 100,
      "kirmizi": 106,
      "dusuk_iyi": true,
-     "asim": 0.01
+     "asim": 0.05
     },
     {
      "metrik": "vix",
@@ -1796,12 +1796,12 @@
      "yesil_alti": 16,
      "kirmizi_ustu": 25,
      "ad": "VIX (korku)",
-     "deger": 17.59,
+     "deger": 17.32,
      "puan": 0,
      "yesil": 16,
      "kirmizi": 25,
      "dusuk_iyi": true,
-     "asim": -0.82
+     "asim": -0.85
     },
     {
      "metrik": "spx_vs_200",
@@ -1848,7 +1848,7 @@
      "yesil_alti": 80,
      "kirmizi_ustu": 100,
      "ad": "Brent",
-     "deger": 89.24,
+     "deger": 89.27,
      "puan": 0,
      "yesil": 80,
      "kirmizi": 100,
@@ -1892,7 +1892,7 @@
     "tur": "risk",
     "seviye": "ORTA",
     "baslik": "Dolar Endeksi (DXY) kırmızı bölgede",
-    "metin": "Dolar Endeksi (DXY) 106,06 ile kırmızı eşik 106'in üstünde. (Faiz Baskısı)",
+    "metin": "Dolar Endeksi (DXY) 106,29 ile kırmızı eşik 106'in üstünde. (Faiz Baskısı)",
     "siralama": 1
    },
    {
@@ -1929,9 +1929,9 @@
       "op": "<",
       "esik": 99,
       "ad": "Dolar Endeksi (DXY)",
-      "mevcut": 106.063,
+      "mevcut": 106.287,
       "saglandi": false,
-      "mesafe": 7.063
+      "mesafe": 7.287
      }
     ],
     "metin": "Tahvil faizi düşer, hisse değerlemeleri üzerindeki yük azalır. Teknoloji ve büyüme hisseleri genelde ilk tepki verir. AI ve uzay temaları (NVDA, VRT, SPCX, RKLB) faize en duyarlı grup.\n",
@@ -1975,9 +1975,9 @@
       "op": ">",
       "esik": 110,
       "ad": "Brent",
-      "mevcut": 89.24,
+      "mevcut": 89.27,
       "saglandi": false,
-      "mesafe": 20.76
+      "mesafe": 20.73
      },
      {
       "metrik": "hy",
@@ -2793,13 +2793,9 @@
    "benchmark": "SPY"
   },
   "degisenler": [
-   "Rejim skoru 43 → 36 (Risk Kapalı).",
-   "10Y Hazine sinyali sarı → kırmızı oldu.",
-   "VIX (korku): 17,68 → 17,59.",
-   "10Y Hazine: %4,98 → %5,01.",
-   "Dolar Endeksi (DXY): 106,24 → 106,06.",
-   "Brent: 87,42 $ → 89,24 $.",
-   "S&P 500: 7.301,3 → 7.349,2."
+   "VIX (korku): 17,59 → 17,32.",
+   "Dolar Endeksi (DXY): 106,06 → 106,29.",
+   "Brent: 89,24 $ → 89,27 $."
   ],
   "kayit": {
    "skor": 36,
@@ -2818,14 +2814,14 @@
     "ndx": 25017.2793,
     "dji": 49799.8281,
     "rut": 2695.6599,
-    "vix": 17.59,
+    "vix": 17.32,
     "move": 86.93,
-    "wti": 82.29,
-    "brent": 89.24,
-    "gold": 3612.7,
-    "btc": 45611.0,
+    "wti": 82.54,
+    "brent": 89.27,
+    "gold": 3622.2,
+    "btc": 47258.5586,
     "us10y": 5.01,
-    "dxy": 106.063
+    "dxy": 106.287
    },
    "saglik": 64,
    "rotasyon": {
@@ -2920,7 +2916,7 @@
      },
      "Duyarlılık": {
       "puan": 7.0,
-      "not": "VIX 17,59 · vade yapısı contango (sakin)",
+      "not": "VIX 17,32 · vade yapısı contango (sakin)",
       "agirlik": 15
      }
     }
@@ -4668,13 +4664,12 @@
       "sembol": "^IXIC",
       "ad": "Nasdaq",
       "genel": true,
-      "hacim": 9063950000.0,
-      "degisim": -32.14,
-      "fark": -4293760000.0,
-      "oran": 95,
-      "medyan": 9578000000.0,
+      "hacim": 7031039000.0,
+      "degisim": -22.43,
+      "fark": -2032911000.0,
+      "oran": 74,
+      "medyan": 9439385000.0,
       "bars": [
-       11346040000.0,
        9222160000.0,
        11362660000.0,
        5545100000.0,
@@ -4693,9 +4688,10 @@
        9740620000.0,
        9652440000.0,
        13357710000.0,
-       9063950000.0
+       9063950000.0,
+       7031039000.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": 0.52
      },
      {
@@ -4736,13 +4732,12 @@
       "sembol": "SPY",
       "ad": "SPY",
       "genel": false,
-      "hacim": 49893600.0,
-      "degisim": -50.97,
-      "fark": -51867400.0,
-      "oran": 82,
-      "medyan": 60559800.0,
+      "hacim": 41289498.0,
+      "degisim": -17.37,
+      "fark": -8679402.0,
+      "oran": 72,
+      "medyan": 57006000.0,
       "bars": [
-       88283800.0,
        64343200.0,
        73112800.0,
        40442200.0,
@@ -4761,22 +4756,22 @@
        64870200.0,
        76297100.0,
        101761000.0,
-       49893600.0
+       49968900.0,
+       41289498.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": 0.56
      },
      {
       "sembol": "QQQ",
       "ad": "QQQ",
       "genel": false,
-      "hacim": 43504100.0,
-      "degisim": -32.44,
-      "fark": -20884900.0,
-      "oran": 87,
-      "medyan": 50205000.0,
+      "hacim": 37377062.0,
+      "degisim": -14.36,
+      "fark": -6268938.0,
+      "oran": 75,
+      "medyan": 49837350.0,
       "bars": [
-       85330800.0,
        57682100.0,
        81996700.0,
        35503700.0,
@@ -4795,22 +4790,22 @@
        49667300.0,
        60190600.0,
        64389000.0,
-       43504100.0
+       43646000.0,
+       37377062.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": 0.01
      },
      {
       "sembol": "SMH",
       "ad": "SMH",
       "genel": false,
-      "hacim": 8162500.0,
-      "degisim": -17.87,
-      "fark": -1775700.0,
-      "oran": 78,
-      "medyan": 10423100.0,
+      "hacim": 9423071.0,
+      "degisim": 15.44,
+      "fark": 1260571.0,
+      "oran": 95,
+      "medyan": 9894050.0,
       "bars": [
-       19194900.0,
        14876600.0,
        14039500.0,
        7695400.0,
@@ -4829,22 +4824,22 @@
        11168900.0,
        14618200.0,
        9938200.0,
-       8162500.0
+       8162500.0,
+       9423071.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": -0.99
      },
      {
       "sembol": "RSP",
       "ad": "RSP",
       "genel": false,
-      "hacim": 9864900.0,
-      "degisim": 4.86,
-      "fark": 457100.0,
-      "oran": 101,
+      "hacim": 8173755.0,
+      "degisim": -17.14,
+      "fark": -1691145.0,
+      "oran": 84,
       "medyan": 9738750.0,
       "bars": [
-       12679600.0,
        10962600.0,
        13721200.0,
        7591600.0,
@@ -4863,22 +4858,22 @@
        11181800.0,
        9665300.0,
        9407800.0,
-       9864900.0
+       9864900.0,
+       8173755.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": -0.12
      },
      {
       "sembol": "IWM",
       "ad": "IWM",
       "genel": false,
-      "hacim": 23636300.0,
-      "degisim": -35.87,
-      "fark": -13218900.0,
-      "oran": 85,
-      "medyan": 27761550.0,
+      "hacim": 15745270.0,
+      "degisim": -33.43,
+      "fark": -7908030.0,
+      "oran": 60,
+      "medyan": 26098500.0,
       "bars": [
-       30118600.0,
        30121300.0,
        33322300.0,
        16121000.0,
@@ -4897,13 +4892,14 @@
        29029300.0,
        29703900.0,
        36855200.0,
-       23636300.0
+       23653300.0,
+       15745270.0
       ],
-      "tarih": "2026-12-21",
+      "tarih": "2026-12-22",
       "fiyat_gun": 0.29
      }
     ],
-    "sonuc": "Sessiz gün — ne alıcı ne satıcı baskın. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %95'i · SPY +%0,56.",
+    "sonuc": "İnce hacim — hareketin teyidi zayıf. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %82'i · SPY +%0,56.",
     "ton": "neu"
    },
    "momentum_stres": {
@@ -4917,19 +4913,19 @@
     }
    },
    "vix": {
-    "vix": 17.59,
+    "vix": 17.32,
     "vix3m": 19.89,
-    "oran": 0.88,
+    "oran": 0.87,
     "yapi": "contango (sakin)"
    },
    "takvim": {
     "opex": "2027-01-15",
-    "opex_is_gunu": 18,
-    "opex_takvim_gunu": 24,
+    "opex_is_gunu": 17,
+    "opex_takvim_gunu": 23,
     "ceyreklik": false,
     "pencere_acik": false,
     "fomc": "2027-01-27",
-    "fomc_gun": 36
+    "fomc_gun": 35
    },
    "bilanco": {
     "kaynak_tarihi": "2026-09-25",
@@ -5007,17 +5003,17 @@
   "ozet": "Makro rejim skoru 36/100 ile 'Risk Kapalı' bölgesinde. En zayıf ayak Faiz Baskısı (0), en güçlü ayak Enflasyon Riski (50).",
   "hikaye": [
    "10Y Hazine 5,01 ile kırmızı eşik 5,00'in üstünde. (Faiz Baskısı)",
-   "Dolar Endeksi (DXY) 106,06 ile kırmızı eşik 106'in üstünde. (Faiz Baskısı)",
+   "Dolar Endeksi (DXY) 106,29 ile kırmızı eşik 106'in üstünde. (Faiz Baskısı)",
    "Eşit ağırlık / S&P (3 ay) 6,72 ile yeşil eşiğin (0) iyi tarafında.",
    "Şu an geçerli senaryo: Yukarı · Faiz geri çekilir, baskı hafifler."
   ],
-  "teknik": "Teknik sağlık skoru 64/100 (Dikkatli iyimserlik). En güçlü ayak Bilanço (10.0/10: HBK tutturma %86,9 (5Y ort. %78)), en zayıf ayak Trend (3.3/10: 6 endeksin 1'si Evre 2 yükselişte). Sessiz gün — ne alıcı ne satıcı baskın. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %95'i · SPY +%0,56.",
+  "teknik": "Teknik sağlık skoru 64/100 (Dikkatli iyimserlik). En güçlü ayak Bilanço (10.0/10: HBK tutturma %86,9 (5Y ort. %78)), en zayıf ayak Trend (3.3/10: 6 endeksin 1'si Evre 2 yükselişte). İnce hacim — hareketin teyidi zayıf. Piyasa toplam hacmi (Nasdaq+NYSE) 20 günlük medyanın %82'i · SPY +%0,56.",
   "portfoy": "Öne çıkan işaretler — SPCX: Geri çekilme bölgesi (zirveden %28) · VRT: Geri çekilme bölgesi (zirveden %48), 200G altında · NVDA: Geri çekilme bölgesi (zirveden %41), 200G altında · QCOM: Geri çekilme bölgesi (zirveden %34), 200G altında · RKLB: Geri çekilme bölgesi (zirveden %59), 200G altında · ISRG: Geri çekilme bölgesi (zirveden %27), 200G üstünde",
   "izle": [
-   "Dolar Endeksi (DXY) şu an 106,06; Yukarı senaryosu için < 99.",
+   "Dolar Endeksi (DXY) şu an 106,29; Yukarı senaryosu için < 99.",
    "10Y Hazine şu an 5,01; Baz senaryosu için 5,05–5,30 arası.",
    "10Y Hazine şu an 5,01; Aşağı senaryosu için > 5,30.",
-   "Brent şu an 89,24; Aşağı senaryosu için > 110."
+   "Brent şu an 89,27; Aşağı senaryosu için > 110."
   ],
   "kaynak": "şablon"
  }
