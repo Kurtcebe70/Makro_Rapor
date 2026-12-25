@@ -3098,5 +3098,55 @@
 "KRE": "geride",
 "SMH": "gucl"
 }
+},
+"2026-12-25": {
+"skor": 50,
+"etiket": "Nötr / Karışık",
+"sinyal": {
+"us10y": -1,
+"dxy": -1,
+"vix": 1,
+"spx_vs_200": 0,
+"breadth": 0,
+"rsp_rel_3m": 1,
+"brent": 0
+},
+"deger": {
+"spx": 7430.9302,
+"ndx": 25187.1504,
+"dji": 50539.1484,
+"rut": 2701.3999,
+"vix": 14.82,
+"move": 82.73,
+"wti": 80.93,
+"brent": 90.8,
+"gold": 3646.7,
+"btc": 49990.0898,
+"us10y": 5.028,
+"dxy": 106.06
+},
+"saglik": 68,
+"rotasyon": {
+"XLC": "lider",
+"IGV": "lider",
+"XLRE": "zayif",
+"XLE": "geride",
+"XLV": "geride",
+"XLY": "zayif",
+"RSP": "zayif",
+"XLU": "zayif",
+"XLP": "geride",
+"XLF": "geride",
+"XLI": "zayif",
+"XBI": "zayif",
+"BOTZ": "lider",
+"XLB": "geride",
+"GRID": "lider",
+"XLK": "gucl",
+"IWM": "geride",
+"SMH": "gucl",
+"ITB": "geride",
+"KRE": "geride"
+}
 }
 }
